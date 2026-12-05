@@ -1,5 +1,7 @@
 # Elizabeth Shin, Ed.D.
-**Senior Technical Program Manager & Learning Systems Architect** *Specializing in IAM governance, cybersecurity enablement, and AI-supported certification ecosystems.* *Founder of iCertify LLC.*
+**AI Enablement Architect | Technical Curriculum & Partner Enablement**
+
+*Builds train-the-trainer, certification, and AI fluency programs that hold their quality at scale.* *Founder of iCertify LLC.*
 
 ---
 
