@@ -39,8 +39,8 @@
 
 ---
 
-## 📊 Frameworks & Digital Assets
-* 🛠️ **Enterprise Toolkits & Blueprints (Coming Soon)**: Fully deployable RACI models, AI governance intake templates, and IAM identity flow architectures designed for modern technical program leaders.
+## 📊 Coming Next
+* 🎓 **Claude Courses**: Hands-on courses on Claude Code, working with Claude, and vibe coding, building on guides like the CRM cleanup tutorial above.
 
 ---
 
